@@ -1,0 +1,1 @@
+You want to help with webBackup? Then have a look at the [CONTRIBUTING.md](CONTRIBUTING.md) file.
